@@ -84,8 +84,8 @@ not power.
 
 == 1.1. Why this question, now
 
-Two pressures meet in commodity main memory. The first is economic. By late 2025
-memory vendors had turned their investment toward High-Bandwidth
+Two pressures meet in commodity main memory. The first is economic.
+Memory vendors had turned their investment toward High-Bandwidth
 Memory for AI accelerators, and the resulting supply imbalance across
 DRAM and NAND was expected to persist through 2026 #strong[\[1\]]. The second is physical. DRAM's planar
 cell is held back by capacitor leakage and short-channel effects, and
@@ -1628,7 +1628,7 @@ deliver. This section asks where the projected device would sit if
 it were aimed there, and answers with measured numbers.
 
 The window real systems accept is narrow and it is measured. Local DRAM
-at idle sits well below it: DDR5 measures 111 to 114 ns on two-socket
+sits well below it: DDR5 measured by the CPUs on the same socket reads 111 to 114 ns on two-socket
 servers, where the far socket of the same machine costs 191 to 193 ns
 #strong[\[27\]], and earlier DDR4 two-socket platforms measure 78 to
 115 ns locally and 142 to 255 ns to the far socket #strong[\[28\]]. Shipped CXL-attached DRAM expanders measure about 214,
@@ -1723,7 +1723,7 @@ measured devices.]
 
   [DDR5, two-socket server],
   [device],
-  [111 to 114 ns idle; 191 to 193 ns to the far socket],
+  [111 to 114 ns from CPUs on the same socket; 191 to 193 ns to the far socket],
   [measured on shipped platforms],
   [#strong[\[27\]]],
 
@@ -2112,7 +2112,7 @@ python3 mbmm_master.py --all \
 
 #strong[\[26\]] M. K. Qureshi, J. Karidis, M. Franceschini, V. Srinivasan, L. Lastras, and B. Abali, \"Enhancing Lifetime and Security of PCM-Based Main Memory with Start-Gap Wear Leveling,\" in #emph[Proc. 42nd Annu. IEEE/ACM Int. Symp. Microarchitecture (MICRO)], 2009, pp. 14-23.
 
-#strong[\[27\]] J. Liu, H. Hadian, H. Xu, D. S. Berger, and H. Li, \"Dissecting CXL Memory Performance at Scale: Analysis, Modeling, and Optimization,\" preprint, arXiv:2409.14317, Sept. 2024, the version read here; published as J. Liu et al., \"Systematic CXL Memory Characterization and Performance Analysis at Scale,\" in #emph[Proc. 30th ACM Int. Conf. Architectural Support for Programming Languages and Operating Systems (ASPLOS)], 2025. DOI: 10.1145/3676641.3715987 (measured idle latency of local and remote-socket DDR5 and of CXL-attached DRAM devices).
+#strong[\[27\]] J. Liu, H. Hadian, H. Xu, D. S. Berger, and H. Li, \"Dissecting CXL Memory Performance at Scale: Analysis, Modeling, and Optimization,\" preprint, arXiv:2409.14317, Sept. 2024, the version read here; published as J. Liu et al., \"Systematic CXL Memory Characterization and Performance Analysis at Scale,\" in #emph[Proc. 30th ACM Int. Conf. Architectural Support for Programming Languages and Operating Systems (ASPLOS)], 2025. DOI: 10.1145/3676641.3715987 (latency of DDR5 measured by the CPUs on the same socket and from the remote socket, and of CXL-attached DRAM devices).
 
 #strong[\[28\]] H. Li, D. S. Berger, L. Hsu, D. Ernst, P. Zardoshti, S. Novakovic, M. Shah, S. Rajadnya, S. Lee, I. Agarwal, M. D. Hill, M. Fontoura, and R. Bianchini, \"Pond: CXL-Based Memory Pooling Systems for Cloud Platforms,\" in #emph[Proc. 28th ACM Int. Conf. Architectural Support for Programming Languages and Operating Systems (ASPLOS)], vol. 2, Mar. 2023, pp. 574-587. DOI: 10.1145/3575693.3578835; preprint arXiv:2203.00241 (local DDR4 platform baselines of 78 and 115 ns, pooling latency overheads, workload latency-acceptability study).
 

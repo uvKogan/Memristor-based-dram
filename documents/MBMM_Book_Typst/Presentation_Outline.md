@@ -53,7 +53,7 @@ absent from every slide.
 | # | Slide | Key content | Book |
 |---|---|---|---|
 | 1 | Title | Title, name, advisor, date; the book; the extended book named as a separate document | Title page, 1.3 |
-| 2 | Why This Question, Now | Economic pressure (DRAM wafers to HBM, late 2025) and physical pressure (capacitor scaling); the narrow question; endurance as the binding constraint; balanced verdict, not advocacy | 1.1, 1.3 |
+| 2 | Why This Question, Now | Economic pressure (DRAM wafers to HBM) and physical pressure (capacitor scaling); the narrow question; endurance as the binding constraint; balanced verdict, not advocacy | 1.1, 1.3 |
 | 3 | The Pipeline, End to End | NVSim to extraction to generation to NVMain 2.0 to post-processing; `mbmm_master.py` as the gate; frozen datasets, 120-run primary matrix, seven sensitivity series, manifests; 783 tests | 2.1, Figure 1 |
 | 4 | Device Characterization at One Matched Organization | Table 1 in full: 20F2 / 4F2, read 10.12 / 4.70 ns, write 15.26 / 24.59 ns, leakage 108.384 mW for both, area 12.008 / 3.540 mm2; MLC multipliers 1.5x and 3.263x from the EMBER macro | **Table 1**, 2.2 |
 | 5 | Baselines and Traces | DDR5-4800 two 32-bit subchannels with JESD79-5 timings and the worst-case-current disclosure; legacy PCM; the two published-silicon rows; 64 B everywhere; 800 MHz assumed. Table 2 condensed: six traces, records, read/write in window, span; time base and window; mcf parked | 2.3, 2.4, **Table 2** |

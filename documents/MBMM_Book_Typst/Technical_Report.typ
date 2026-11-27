@@ -24,9 +24,9 @@
 
 = Abstract
 <abstract>
-The memory supply-demand gap of late 2025, driven by the reallocation of
+The memory supply-demand gap, driven by the reallocation of
 DRAM wafers to High-Bandwidth Memory (HBM) for AI #strong[\[1\], \[2\]],
-necessitates alternative technologies for commodity main memory. This
+motivates the evaluation of alternative technologies for commodity main memory. This
 research evaluates 22nm Memristor-based Non-Volatile Memory (NVM) as a
 DRAM replacement in standard DIMMs. Utilizing a cross-layer pipeline
 bridging NVSim #strong[\[3\]] and NVMain 2.0 #strong[\[4\]], I
@@ -272,7 +272,7 @@ not.]
   scaling limits, specifically capacitor leakage and transistor
   short-channel effects #strong[\[5\]].
 
-- #strong[Economic Drivers]: By late 2025, the massive reallocation of
+- #strong[Economic Drivers]: The massive reallocation of
   DRAM wafers to AI-focused HBM production created a severe
   supply-demand gap for commodity main memory #strong[\[1\], \[2\]], on
   top of the longer server refresh cycles hyperscalers had adopted since
@@ -3806,8 +3806,8 @@ Intel and Micron in 2015 #strong[\[100\]] - and Optane is the
 <the-measured-far-memory-window>
 
 Real systems accept a surprisingly narrow band of far-memory latency,
-and the band is measured rather than declared. Local DRAM at idle sits
-at 80 to 115 ns, with DDR5 measured at 111 to 114 ns on two-socket
+and the band is measured rather than declared. Local DRAM sits
+at 80 to 115 ns, with DDR5 measured at 111 to 114 ns by the CPUs on the same socket on two-socket
 servers and platform baselines of 78 and 115 ns reported in Microsoft's
 Pond study #strong[\[84\]], #strong[\[85\]]. Crossing to the far socket
 of the same machine costs 140 to 193 ns on two sockets and 411 ns on
@@ -3837,7 +3837,7 @@ per-workload property, not a number. A second confusion is worth
 settling in the same place, because the two bands are often swapped in
 discussion: #strong[the few-hundred-nanosecond band measured above
 belongs to CXL-attached DRAM #emph[devices], not to local DRAM.] Local
-DRAM idle latency is far below it - 111 to 114 ns of measured DDR5 on
+DRAM latency is far below it - 111 to 114 ns of DDR5 measured by the CPUs on the same socket on
 two-socket servers, and platform baselines of 78 and 115 ns
 #strong[\[84\]], #strong[\[85\]] - so a figure drawn from the device
 band cannot be used as a DRAM reference, and a device built to sit
@@ -3968,7 +3968,7 @@ substitute for another.
 
   [DDR5 on a two-socket server],
   [device],
-  [111 to 114 ns idle; 140 to 193 ns to the far socket],
+  [111 to 114 ns from CPUs on the same socket; 191 to 193 ns to the far socket],
   [#box[38.4 GB/s] per channel; about #box[307 GB/s] per 8-channel socket],
   [#strong[\[84\]], #strong[\[86\]], #strong[\[93\]]],
 
@@ -4630,7 +4630,7 @@ September series and every NVSim characterization).
 
 #strong[\[83\]] \"Effect of threshold switching selectors on one-selector one-resistor crossbar arrays\" (a 10% read margin needs a half-bias nonlinearity around 8,000 and an on/off window of 5), ResearchGate record 351467888. \[Online\]. Available: #link("https://www.researchgate.net/publication/351467888_Effect_of_Threshold_Switching_Selectors_on_One-Selector_One-Resistor_Crossbar_Arrays")[#underline[https:\/\/www.researchgate.net/publication/351467888\_Effect\_of\_Threshold\_Switching\_Selectors\_on\_One-Selector\_One-Resistor\_Crossbar\_Arrays]].
 
-#strong[\[84\]] Measured idle latency of local and remote-socket DDR5 and of CXL-attached DRAM devices, preprint, arXiv:2409.14317. \[Online\]. Available: #link("https://arxiv.org/abs/2409.14317")[#underline[https:\/\/arxiv.org/abs/2409.14317]].
+#strong[\[84\]] Latency of DDR5 measured by the CPUs on the same socket and from the remote socket, and of CXL-attached DRAM devices, preprint, arXiv:2409.14317. \[Online\]. Available: #link("https://arxiv.org/abs/2409.14317")[#underline[https:\/\/arxiv.org/abs/2409.14317]].
 
 #strong[\[85\]] \"Pond\": CXL-based memory pooling for cloud platforms (Microsoft Azure), preprint, arXiv:2203.00241 (local DDR5 platform baselines, pooling latency overheads, workload latency-acceptability study). \[Online\]. Available: #link("https://arxiv.org/abs/2203.00241")[#underline[https:\/\/arxiv.org/abs/2203.00241]].
 
