@@ -2381,18 +2381,22 @@ cell below 100 cycles without verify. The citation has been withdrawn
 for this purpose. The best-sourced planning value for a gigabit-class
 storage-class memory is #strong[10#super[6] cycles], which Chen\'s 2020
 review states as the typical specification for that application
-\[47\], and 10#super[6] is the primary basis used throughout this
-section. Two bounds are carried alongside it: 10#super[4], the floor
-that qualified array-level parts actually ship at (TSMC\'s 22nm macro is
-qualified to 10K SET+RESET cycles \[50\], and the EMBER macro reports
-10K for 1 to 2 bits per cell \[31\]), and 10#super[7] as an optimistic
-ceiling. Laboratory single-device results reach 10#super[10] to
+\[47\], and 10#super[6] is this model\'s planning assumption throughout
+this section. Two sensitivity cases are carried alongside it:
+10#super[4] as the low case and 10#super[7] as the optimistic case. Both
+are sensitivity inputs to this model, not shipped-part ratings. For
+scale only, one product example: the industry survey \[46\] reports
+TSMC\'s 40 nm ReRAM at a consumer-grade certified 10#super[4] switching
+cycles. Two array-level results are separate from that rating: TSMC\'s
+22nm macro reports read window and access time after a 175 °C
+retention bake that follows 10K SET+RESET operations \[50\], and the
+EMBER research macro measures 10K array-level endurance for 1 to 2 bits
+per cell \[31\]. Laboratory single-device results reach 10#super[10] to
 10#super[12] \[45\], but \[15\] finds that most claims above
-10#super[6] rest on very few measured points from one device, and \[46\]
-places shipped filamentary parts at 10#super[4] to 10#super[7]. Every
+10#super[6] rest on very few measured points from one device. Every
 lifetime below scales linearly with this choice: reading Table 5 at
-10#super[4] divides every figure by 100, and at 10#super[7] multiplies
-it by 10.
+10#super[4] divides every figure by 100, and at the optimistic
+10#super[7] case multiplies it by 10.
 
 #strong[Wear is now measured per location rather than assumed uniform.]
 A per-location write counter was added to NVMain\'s endurance model for
@@ -2575,9 +2579,9 @@ module, a cell must survive #strong[2.6 × 10#super[5] cycles under GCC,
 ideal leveling], and 6.3, 6.5 and 4.3 × 10#super[6] under randomized
 Start-Gap. Against the 10#super[6] planning value from \[47\], GCC
 clears the bar under ideal leveling by a factor of four and everything
-else fails it by factors of 2.3 to 6.5. Against a 10#super[4]
-array-qualified part, nothing clears it. Against an optimistic
-10#super[7], everything clears it under ideal leveling and all three
+else fails it by factors of 2.3 to 6.5. Against the 10#super[4] low
+case, nothing clears it. Against the optimistic 10#super[7]
+sensitivity case, everything clears it under ideal leveling and all three
 clear it under randomized Start-Gap (59, 19 and 30 years). The honest
 summary is that #strong[a ten-year ReRAM main memory requires a cell
 rated at least in the high 10#super[6] range and a wear-leveling scheme

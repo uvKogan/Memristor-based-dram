@@ -170,7 +170,15 @@ Added 2026-09-05 (Shahar-notes item 6): Intel's measured off-state leakage on fa
 Added 2026-09-13 (Shahar-notes item 8): a real, peer-reviewed >10^10-cycle demonstration on a 40 nm HfO2/Hf 1T1R cell - the kind of figure behind a recalled "~10^9" endurance rating, a rating the 2026-09 revision withdrew together with the 10^7 SLC value. Cited in §3.1.4 as the high end of the literature, next to [15]'s caution that such single-device, sparsely sampled claims overestimate lifetime. Also appears in [15]'s own bibliography. vol. 59, no. 12, pp. 3243-3249, DOI 10.1109/TED.2012.2218607.
 
 **[46] M. Hellenbrand, I. Teck, J. L. MacManus-Driscoll, "Progress of emerging non-volatile memory technologies in industry," MRS Communications, 2024**
-Added 2026-09-13 (Shahar-notes item 8): a company-by-company industry survey showing shipped or qualified filamentary RRAM parts (Panasonic, Nuvoton, Weebit Nano, Fujitsu, Crossbar, IntrinSic) rated at 10^4-10^7 cycles. Cited in §3.1.4 to show where the 10^7 SLC rating of the 3 September version sat against production reality; that rating was withdrawn in the 2026-09 revision for the 10^6 planning value (Chen, IEEE TED 2020), which this band also contains. Its 10^12-10^15 figures are FRAM/MRAM, not RRAM - never quote them as RRAM endurance. vol. 14, pp. 1099-1112, DOI 10.1557/s43579-024-00660-2.
+Added 2026-09-13 (Shahar-notes item 8): a company-by-company survey of emerging NVM in industry. It gives no overall ReRAM endurance range. Table I is qualitative and rates ReRAM endurance "Moderate" (p. 1101); Table II lists top figures per metric drawn from product information and company research papers, and its ReRAM endurance entry is a single figure, not a range (p. 1102). ReRAM figures, each under its company heading in the company-details section:
+- Product rating: TSMC, 40 nm, consumer-grade certified switching endurance of 10^4 cycles (p. 1108).
+- Weebit Nano, 130 nm: 10^4 endurance cycles; qualification of the same 130 nm architecture at 10^5 was ongoing at the time of the survey (p. 1108).
+- Infineon: 125K switching cycles (p. 1104).
+- Vendor white paper: Fujitsu, write endurance of 5 x 10^5 cycles (2023 RRAM white paper, p. 1104).
+- Licensing claim: Crossbar, >10^6 write cycles (p. 1103).
+- Research and demonstrations, not product ratings: Weebit Nano with CEA-Leti, >10^5 switching cycles on a 28 nm node (2022 demonstration, p. 1108); IntrinSic, switching endurance of 10^7 cycles from the journal publication its technology is based on (p. 1105); Samsung, 10^12 switching cycles from 2011 tantalum-oxide ReRAM research and >10^7 at VLSI 2024 (p. 1106). Samsung's 10^12 is also Table II's ReRAM endurance entry (p. 1102); it is a research result, not a part rating.
+
+Cited in §3.1.4 only for TSMC's 10^4 rating, as one example for scale beside the 10^4 low sensitivity case. The 10^6 used throughout §3.1.4 is the model's planning assumption (Chen, IEEE TED 2020), not a rating from this survey. The 10^7 SLC rating of the 3 September version was withdrawn in the 2026-09 revision; §3.1.4 keeps 10^7 only as the optimistic sensitivity case. vol. 14, pp. 1099-1112, DOI 10.1557/s43579-024-00660-2.
 
 ---
 
@@ -190,7 +198,7 @@ SanDisk/Toshiba's shipped 32 Gb cross-point: the book's primary 1S1R ground trut
 Micron/Sony's 16 Gb 1T1R part: the primary 1T1R ground truth, with a buried recessed-channel access transistor at 6F2. Its Table 1 read/write timings (2.3 / 11.7 us) generate the 1T1R SILICON sensitivity configuration. Note it is the same device family as [33].
 
 **[50] C.-C. Chou et al., "A 22nm 96Kx144 RRAM Macro...," VLSI 2020**
-TSMC's 22nm macro, the only primary 22nm 1T1R organization located (768 cells per bitline, 64 bitlines per sense amp). Cited in the book for its qualification endurance, 10K SET+RESET cycles, which is the array-level floor beneath the 10^6 planning value.
+TSMC's 22nm macro, the only primary 22nm 1T1R organization located (768 cells per bitline, 64 bitlines per sense amp). Cited in the book for its retention-after-cycling test: Chou reports read window and access time for samples baked at 175 °C for 11 hours after 10K SET+RESET operations (Figs. 9–10). This describes a test condition, not a product endurance rating.
 
 **[51] J. Zhou, K.-H. Kim, W. Lu, "Crossbar RRAM Arrays: Selector Device Requirements During Read Operation," IEEE TED 61(5), 2014**
 The read model behind the book's analytic selector layer. The paper publishes no closed-form equation (it runs HSPICE), so the layer implements a reduced network solve validated against 13 points of its Fig. 3(b) and the array power of its Fig. 8(a). Its Table I also supplies the OTS nonlinearity bound.
